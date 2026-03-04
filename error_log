@@ -1,0 +1,31 @@
+[05-Jun-2025 07:35:49 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens in /home/trademo2/public_html/pre-site/like_handler.php:20
+Stack trace:
+#0 /home/trademo2/public_html/pre-site/like_handler.php(20): PDOStatement->execute()
+#1 {main}
+  thrown in /home/trademo2/public_html/pre-site/like_handler.php on line 20
+[05-Jun-2025 07:35:54 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens in /home/trademo2/public_html/pre-site/like_handler.php:20
+Stack trace:
+#0 /home/trademo2/public_html/pre-site/like_handler.php(20): PDOStatement->execute()
+#1 {main}
+  thrown in /home/trademo2/public_html/pre-site/like_handler.php on line 20
+[05-Jun-2025 07:37:03 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/trademo2/public_html/pre-site/connect_fl.php on line 3
+[05-Jun-2025 07:38:26 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY093]: Invalid parameter number: number of bound variables does not match number of tokens in /home/trademo2/public_html/pre-site/like_handler.php:20
+Stack trace:
+#0 /home/trademo2/public_html/pre-site/like_handler.php(20): PDOStatement->execute()
+#1 {main}
+  thrown in /home/trademo2/public_html/pre-site/like_handler.php on line 20
+[21-Jun-2025 11:20:59 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`trademo2_pre_site`.`viewers`, CONSTRAINT `viewers_ibfk_2` FOREIGN KEY (`designer_id`) REFERENCES `designers` (`id`) ON DELETE SET NULL) in /home/trademo2/public_html/pre-site/item-details.php:51
+Stack trace:
+#0 /home/trademo2/public_html/pre-site/item-details.php(51): PDOStatement->execute()
+#1 {main}
+  thrown in /home/trademo2/public_html/pre-site/item-details.php on line 51
+[21-Jun-2025 11:23:09 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`trademo2_pre_site`.`viewers`, CONSTRAINT `viewers_ibfk_2` FOREIGN KEY (`designer_id`) REFERENCES `designers` (`id`) ON DELETE SET NULL) in /home/trademo2/public_html/pre-site/item-details.php:51
+Stack trace:
+#0 /home/trademo2/public_html/pre-site/item-details.php(51): PDOStatement->execute()
+#1 {main}
+  thrown in /home/trademo2/public_html/pre-site/item-details.php on line 51
+[21-Jun-2025 11:30:49 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`trademo2_pre_site`.`viewers`, CONSTRAINT `viewers_ibfk_2` FOREIGN KEY (`designer_id`) REFERENCES `designers` (`id`) ON DELETE SET NULL) in /home/trademo2/public_html/pre-site/item-details.php:51
+Stack trace:
+#0 /home/trademo2/public_html/pre-site/item-details.php(51): PDOStatement->execute()
+#1 {main}
+  thrown in /home/trademo2/public_html/pre-site/item-details.php on line 51
